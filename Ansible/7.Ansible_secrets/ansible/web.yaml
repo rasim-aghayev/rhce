@@ -1,0 +1,26 @@
+---
+- name: Web Server Playbook
+  hosts: webserver
+  become: yes
+  tasks:
+    - block:
+        - name: Ping yoxla
+          ansible.builtin.ping:
+
+        - name: httpd quraşdır və başlat
+          ansible.builtin.service:
+            name: httpd
+            state: started
+            enabled: yes
+
+      rescue:
+        - name: Xeta bas verdi
+          ansible.builtin.debug:
+            msg: "XETA: Server erisemez ve ya httpd baslamadi!"
+
+      always:
+        - name: Loqa yaz
+          ansible.builtin.lineinfile:
+            path: /tmp/ansible.log
+            line: "{{ ansible_date_time.iso8601 }} | {{ inventory_hostname }} | Tapshiriq bitdi"
+            create: yes

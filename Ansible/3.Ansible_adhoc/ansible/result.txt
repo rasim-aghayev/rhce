@@ -1,0 +1,10 @@
+192.168.153.12 | CHANGED | rc=0 >>
+cluster:x:2026:2026::/home/cluster:/bin/bash
+192.168.153.10 | CHANGED | rc=0 >>
+cluster:x:2026:2026::/home/cluster:/bin/bash
+192.168.153.11 | CHANGED | rc=0 >>
+cluster:x:2026:2026::/home/cluster:/bin/bash
+192.168.153.13 | CHANGED | rc=0 >>
+cluster:x:2026:2026::/home/cluster:/bin/bash
+192.168.153.14 | CHANGED | rc=0 >>
+cluster:x:2026:2026::/home/cluster:/bin/bash

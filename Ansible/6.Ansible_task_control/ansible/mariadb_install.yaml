@@ -1,0 +1,34 @@
+---
+  - hosts: all
+    gather_facts: yes
+    vars:
+      required_disk_space_gb: 10
+      mariadb_package: mariadb-server
+    
+    tasks:
+
+         - name: Get root mount free space in GB
+           set_fact:
+             free_space_gb: "{{ (ansible_facts.mounts
+                               | selectattr('mount', 'equalto', '/')
+                               | list)[0].size_available // 1073741824 }}"
+
+
+         - name: Show free disk space
+           debug:
+             msg: "Free disk space is {{ free_space_gb }} GB"
+
+         - name: Check if there is enough disk space
+           debug:
+             msg: "There is enough disk space"
+           when: free_space_gb | int >= required_disk_space_gb
+
+         - name: Install MariaDB
+           ansible.builtin.package:
+             name: "{{ mariadb_package }}"
+             state: present
+           when: free_space_gb | int >= required_disk_space_gb 
+
+
+
+    

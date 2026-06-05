@@ -1,0 +1,17 @@
+$ORIGIN .
+$TTL 86400	; 1 day
+153.168.192.in-addr.arpa IN SOA	153.168.192.in-addr.arpa. edu.local. (
+				0          ; serial
+				86400      ; refresh (1 day)
+				3600       ; retry (1 hour)
+				604800     ; expire (1 week)
+				10800      ; minimum (3 hours)
+				)
+			NS	153.168.192.in-addr.arpa.
+			A	127.0.0.1
+			PTR	localhost.
+			AAAA	::1
+$ORIGIN 153.168.192.in-addr.arpa.
+10			PTR	node01.edu.local
+11			PTR	node02.edu.local
+15			PTR	mail.edu.local

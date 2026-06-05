@@ -1,0 +1,11 @@
+---
+- hosts: all
+  name: fail copy
+  tasks:
+   - name: invertory aghayev file copy to other hosts
+     ansible.builtin.copy:
+       src: /home/sandy/ansible/inventory
+       dest: /home/aghayev/
+       owner: aghayev
+       group: aghayev
+       mode: 0644

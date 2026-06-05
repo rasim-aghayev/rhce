@@ -1,0 +1,30 @@
+---
+  - hosts: all
+    tasks:
+
+      - name:
+        ansible.builtin.file:
+          path: /tmp/date.log
+          state: touch
+          owner: sandy
+          group: sandy
+          mode: '0644'
+
+
+      - name:
+        ansible.builtin.cron:
+          name: "1 minute"
+          user: sandy
+          minute: "*"
+          job: "date >> /tmp/date.log"
+          state: present
+
+
+      - name:
+        ansible.builtin.cron:
+          name: "30 sec"
+          user: sandy
+          minute: "*"
+          job: "(sleep 30; date >> /tmp/date.log)"
+          state: present
+

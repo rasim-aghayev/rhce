@@ -1,0 +1,85 @@
+---
+   - hosts: all
+     tasks:
+
+        - name: 1)
+          community.general.parted: device=/dev/sdb unit=MiB
+          register: sdb_info
+          when: ansible_facts['devices']['sdb'] is defined
+
+
+        - name: 2)
+          community.general.parted:
+            device: /dev/sdb
+            number: 1
+            state: present
+          when: ansible_facts['devices']['sdb'] is defined
+
+
+        - name: 3)
+          community.general.lvg:
+            vg: vgdata
+            pvs: /dev/sdb1
+          when: ansible_facts['devices']['sdb']['partitions']['sdb1'] is defined
+
+
+        - name: 4)
+          ansible.builtin.setup:
+
+
+        - name: 5)
+          community.general.lvol:
+            vg: vgdata
+            lv: lvdate
+            size: 3000
+          when:
+              - ansible_facts['vgs']['vgdata'] is defined
+              - sdb_info.disk.size > 3000
+
+
+        - name: 6)
+          ansible.builtin.setup:
+
+
+        - name: 7)
+          ansible.builtin.debug:
+            msg: "If the disk size is insufficient"
+          when:
+            - ansible_facts['vgs']['vgdata'] is defined
+            - sdb_info.disk.size < 3000
+
+
+        - name: 8)
+          community.general.lvol:
+            vg: vgdata
+            lv: lvdate
+            size: 2600
+          when:
+              - ansible_facts['vgs']['vgdata'] is defined
+              - sdb_info.disk.size < 3000
+
+
+        - name: 9)
+          ansible.builtin.setup:
+
+
+        - name: 10)
+          ansible.builtin.debug:
+            msg: "If the device or partition is not found"
+          when: ansible_facts['vgs']['vgdata'] is defined
+
+
+        - name: 11)
+          community.general.filesystem:
+            fstype: xfs
+            dev: /dev/vgdata/lvdate
+          when: ansible_facts['lvm']['lvs']['lvdate'] is defined
+
+
+        - name: 12)
+          ansible.posix.mount:
+            path: /mnt
+            src: /dev/vgdata/lvdate
+            fstype: xfs
+            state: mounted
+          when: ansible_facts['lvm']['lvs']['lvdate'] is defined 

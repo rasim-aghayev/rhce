@@ -1,0 +1,8 @@
+- Host: Node03, - OS: RedHat, - Memory: 731 MB - Size: 5.00 GB
+
+- Host: Node05, - OS: RedHat, - Memory: 731 MB - Size: 20.00 GB
+
+- Host: Node02, - OS: RedHat, - Memory: 731 MB - Size: 20.00 GB
+
+- Host: Node04, - OS: RedHat, - Memory: 731 MB - Size: 20.00 GB
+

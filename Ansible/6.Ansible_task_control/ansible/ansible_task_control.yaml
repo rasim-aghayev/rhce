@@ -1,0 +1,20 @@
+---
+- name: Install Elasticsearch if enough memory
+  hosts: all
+  become: yes
+  gather_facts: yes
+
+  vars:
+    min_required_memory: 1024   # MB
+
+  tasks:
+
+    - name: Show free memory
+      ansible.builtin.debug:
+        msg: "Free memory is {{ ansible_facts['memory_mb']['real']['free'] }} MB"
+
+    - name: Install Elasticsearch
+      ansible.builtin.yum:
+        name: elasticsearch
+        state: present
+      when: ansible_facts['memory_mb']['real']['free'] >= min_required_memory

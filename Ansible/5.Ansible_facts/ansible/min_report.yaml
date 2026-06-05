@@ -1,0 +1,18 @@
+---
+- hosts: all
+  gather_facts: yes
+  tasks:
+
+    - name: Show minimal info
+      ansible.builtin.lineinfile:
+        path: /home/sandy/ansible/min_report.txt
+        line: >
+          - Host: {{ ansible_hostname }},
+          - OS: {{ ansible_distribution }},
+          - Memory: {{ ansible_memtotal_mb }} MB
+          - Size: {{ansible_facts['devices']['sda']['size']}}
+        owner: sandy
+        group: sandy
+        create: yes
+      delegate_to: localhost
+

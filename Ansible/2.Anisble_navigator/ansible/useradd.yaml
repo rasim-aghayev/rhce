@@ -1,0 +1,12 @@
+---
+ - hosts: all
+   name: useradd
+   tasks:
+    - name:
+      ansible.builtin.user:
+        name: aghayev
+        comment: Rasim Aghayev
+        uid: 2026
+        shell: /bin/bash
+       
+

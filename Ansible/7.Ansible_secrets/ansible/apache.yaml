@@ -1,0 +1,9 @@
+---
+   - hosts: webserver
+     tasks:
+
+
+       - ansible.builtin.yum:
+          name: httpd
+          state: latest
+

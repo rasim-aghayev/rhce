@@ -1,0 +1,23 @@
+- hosts: all
+  gather_facts: yes
+  tasks:
+    - name: Gather interface details
+      set_fact:
+        host_network_info: |
+          {
+            "hostname": "{{ ansible_hostname }}",
+            "interfaces": {
+              {% for iface in ansible_facts['interfaces'] %}
+              "{{ iface }}": {
+                "ipv4": "{{ ansible_facts[iface]['ipv4'] | default([]) }}"
+              }{% if not loop.last %},{% endif %}
+              {% endfor %}
+            }
+          }
+
+    - name: Save consolidated JSON report
+      local_action:
+        module: copy
+        content: "{{ host_network_info }}"
+        dest: "./network_report_{{ inventory_hostname }}.json"
+

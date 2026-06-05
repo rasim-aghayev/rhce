@@ -1,0 +1,17 @@
+$ORIGIN .
+$TTL 86400	; 1 day
+sub.153.168.192.in-addr.arpa IN	SOA sub.153.168.192.in-addr.arpa. ingress.local. (
+				0          ; serial
+				86400      ; refresh (1 day)
+				3600       ; retry (1 hour)
+				604800     ; expire (1 week)
+				10800      ; minimum (3 hours)
+				)
+			NS	sub.153.168.192.in-addr.arpa.
+			A	127.0.0.1
+			PTR	localhost.
+			AAAA	::1
+$ORIGIN sub.153.168.192.in-addr.arpa.
+10			PTR	node01.ingress.local
+11			PTR	node02.ingress.local
+15			PTR	mail.ingress.local

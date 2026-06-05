@@ -1,0 +1,18 @@
+- hosts: all
+  gather_facts: yes
+  tasks:
+    - name: Build JSON structure
+      set_fact:
+        host_info: |
+          {
+            "hostname": "{{ ansible_hostname }}",
+            "interfaces": {{ ansible_facts['interfaces'] | to_json }},
+            "default_ipv4": {{ ansible_facts['default_ipv4'] | to_json }}
+          }
+
+    - name: Save JSON report locally
+      local_action:
+        module: copy
+        content: "{{ host_info }}"
+        dest: "./report_{{ inventory_hostname }}.json"
+

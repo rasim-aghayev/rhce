@@ -1,0 +1,16 @@
+$TTL 3H
+@	IN SOA	@ edu.local. (
+					0	; serial
+					1D	; refresh
+					1H	; retry
+					1W	; expire
+					3H )	; minimum
+	NS	@
+	A	127.0.0.1
+	AAAA	::1
+
+node01	IN	A	192.168.153.10
+node02	IN	A	192.168.153.11
+node07	IN	CNAME	node02.edu.local.
+mail	IN	A	192.168.153.15
+@	IN	MX  10	mail.edu.local.

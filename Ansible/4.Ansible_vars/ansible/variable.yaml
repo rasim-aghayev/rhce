@@ -1,0 +1,13 @@
+---
+ - hosts: proxy
+   vars:
+     mydistro: salam
+   tasks:
+
+      - name:  
+        ansible.builtin.debug:
+         msg: "{{mydistro}}"
+
+
+
+

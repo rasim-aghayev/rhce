@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Əyləncə Saytı 😄</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      text-align: center;
+      background-color: #f0f8ff;
+      margin: 0;
+      padding: 0;
+      transition: background-color 0.6s ease;
+    }
+
+    h1 {
+      margin-top: 40px;
+      color: #333;
+    }
+
+    .clock {
+      font-size: 2em;
+      margin-top: 20px;
+      color: #0078d7;
+    }
+
+    button {
+      background-color: #0078d7;
+      color: white;
+      border: none;
+      padding: 15px 25px;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      margin: 20px;
+      transition: transform 0.2s, background-color 0.3s;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+      background-color: #005fa3;
+    }
+
+    .quote {
+      font-size: 1.3em;
+      color: #444;
+      margin: 20px auto;
+      width: 70%;
+      font-style: italic;
+    }
+
+    footer {
+      margin-top: 50px;
+      color: #777;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <h1>😄 Əyləncə Saytına Xoş Gəldin!</h1>
+
+  <div class="clock" id="clock"></div>
+
+  <div class="quote" id="quote">Kliklə və gül! 😆</div>
+
+  <button onclick="changeColor()">Rəngi Dəyiş 🎨</button>
+  <button onclick="newQuote()">Yeni Zarafat 😜</button>
+
+  <footer>© 2025 Rasimin əyləncə küncü</footer>
+
+  <script>
+    // Saat funksiyası
+    function updateClock() {
+      const now = new Date();
+      const timeString = now.toLocaleTimeString("az-AZ");
+      document.getElementById("clock").textContent = timeString;
+    }
+    setInterval(updateClock, 1000);
+    updateClock();
+
+    // Arxa fon rəngi dəyişmə
+    function changeColor() {
+      const colors = ["#ffb6c1", "#87cefa", "#98fb98", "#ffd700", "#ffa07a", "#dda0dd", "#f0e68c"];
+      const randomColor = colors[Math.floor(Math.random() * colors.length)];
+      document.body.style.backgroundColor = randomColor;
+    }
+
+    // Zarafatlar / sitatlar
+    const quotes = [
+      "Proqramçılar niyə qəhvəni çox sevir? — Çünki kod səhvsiz olmur!",
+      "Linux: harada hər şey fayldır, hətta sənin zarafatın da!",
+      "404: Zarafat tapılmadı 😂",
+      "Bug tapdınsa, onu ev heyvanı kimi saxla 🐛",
+      "Tomcat başladı, amma sən hələ də yatırsan 😴",
+      "DevOps deyir: Mən deploydayam, danışma indi! 🚀"
+    ];
+
+    function newQuote() {
+      const randomQuote = quotes[Math.floor(Math.random() * quotes.length)];
+      document.getElementById("quote").textContent = randomQuote;
+    }
+  </script>
+</body>
+</html>
+

@@ -1,0 +1,15 @@
+---
+- hosts: all
+  gather_facts: yes
+
+  tasks:
+
+    - name: Write minimal inventory report
+      ansible.builtin.lineinfile:
+        path: /home/sandy/ansible/min_777.txt
+        line: "Host: {{ ansible_hostname }}, OS: {{ ansible_distribution }}, Size: {{ ansible_facts['devices']['sda']['size'] }}, Memory: {{ ansible_memtotal_mb }} MB"
+        create: yes
+        owner: sandy
+        group: sandy
+      delegate_to: localhost
+

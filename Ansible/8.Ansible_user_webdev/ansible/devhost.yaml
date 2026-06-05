@@ -1,0 +1,41 @@
+---
+- hosts: prod
+  vars_files:
+    - /home/sandy/ansible/userslist.yml
+    - /home/sandy/ansible/lock.yml
+  tasks:
+
+    - name: Ensure devops group exists
+      ansible.builtin.group:
+        name: devops
+        state: present
+
+    - name: Create developer users on devhosts
+      ansible.builtin.user:
+        name: "{{ item.username }}"
+        password: "{{ pw_dev }}"
+        groups: devops
+        state: present
+      loop: "{{ userslist }}"
+      when: item.job == 'developer'
+
+
+- hosts: proxy
+  vars_files:
+    - /home/sandy/ansible/userslist.yml
+    - /home/sandy/ansible/lock.yml
+  tasks:
+
+    - name: Ensure managers group exists
+      ansible.builtin.group:
+        name: managers
+        state: present
+
+    - name: Create manager users on proxy
+      ansible.builtin.user:
+        name: "{{ item.username }}"
+        password: "{{ pw_mgr }}"
+        groups: managers
+        state: present
+      loop: "{{ userslist }}"
+      when: item.job == 'manager'

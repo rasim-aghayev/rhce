@@ -1,0 +1,542 @@
+12-Nov-2025 10:39:51.623 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/11.0.14
+12-Nov-2025 10:39:51.626 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Nov 5 2025 19:03:02 UTC
+12-Nov-2025 10:39:51.626 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 11.0.14.0
+12-Nov-2025 10:39:51.626 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Linux
+12-Nov-2025 10:39:51.626 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            5.14.0-570.58.1.el9_6.x86_64
+12-Nov-2025 10:39:51.626 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+12-Nov-2025 10:39:51.626 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /tomcat/java_versions/jdk-17
+12-Nov-2025 10:39:51.626 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17+35-2724
+12-Nov-2025 10:39:51.626 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+12-Nov-2025 10:39:51.626 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /tomcat/tomcat_versions/multi-instance/instance-2
+12-Nov-2025 10:39:51.627 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /tomcat/tomcat_versions/apache-tomcat-11.0.14
+12-Nov-2025 10:39:51.633 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/tomcat/tomcat_versions/multi-instance/instance-2/conf/logging.properties
+12-Nov-2025 10:39:51.633 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+12-Nov-2025 10:39:51.633 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+12-Nov-2025 10:39:51.633 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+12-Nov-2025 10:39:51.633 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+12-Nov-2025 10:39:51.633 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+12-Nov-2025 10:39:51.633 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+12-Nov-2025 10:39:51.633 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+12-Nov-2025 10:39:51.633 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+12-Nov-2025 10:39:51.633 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+12-Nov-2025 10:39:51.633 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --enable-native-access=ALL-UNNAMED
+12-Nov-2025 10:39:51.633 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/tomcat/tomcat_versions/multi-instance/instance-2
+12-Nov-2025 10:39:51.633 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/tomcat/tomcat_versions/apache-tomcat-11.0.14
+12-Nov-2025 10:39:51.633 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/tomcat/tomcat_versions/multi-instance/instance-2/temp
+12-Nov-2025 10:39:51.634 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib]
+12-Nov-2025 10:39:51.779 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8082"]
+12-Nov-2025 10:39:51.793 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [287] milliseconds
+12-Nov-2025 10:39:51.820 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+12-Nov-2025 10:39:51.820 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/11.0.14]
+12-Nov-2025 10:39:51.833 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/tomcat/tomcat_versions/multi-instance/instance-2/webapps/sample.war]
+12-Nov-2025 10:39:52.027 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/tomcat/tomcat_versions/multi-instance/instance-2/webapps/sample.war] has finished in [193] ms
+12-Nov-2025 10:39:52.027 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/tomcat/tomcat_versions/multi-instance/instance-2/webapps/docs]
+12-Nov-2025 10:39:52.047 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/tomcat/tomcat_versions/multi-instance/instance-2/webapps/docs] has finished in [19] ms
+12-Nov-2025 10:39:52.047 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/tomcat/tomcat_versions/multi-instance/instance-2/webapps/examples]
+12-Nov-2025 10:39:52.219 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/tomcat/tomcat_versions/multi-instance/instance-2/webapps/examples] has finished in [172] ms
+12-Nov-2025 10:39:52.219 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/tomcat/tomcat_versions/multi-instance/instance-2/webapps/host-manager]
+12-Nov-2025 10:39:52.234 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/tomcat/tomcat_versions/multi-instance/instance-2/webapps/host-manager] has finished in [15] ms
+12-Nov-2025 10:39:52.234 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/tomcat/tomcat_versions/multi-instance/instance-2/webapps/manager]
+12-Nov-2025 10:39:52.247 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/tomcat/tomcat_versions/multi-instance/instance-2/webapps/manager] has finished in [13] ms
+12-Nov-2025 10:39:52.247 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/tomcat/tomcat_versions/multi-instance/instance-2/webapps/ROOT]
+12-Nov-2025 10:39:52.257 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/tomcat/tomcat_versions/multi-instance/instance-2/webapps/ROOT] has finished in [9] ms
+12-Nov-2025 10:39:52.259 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8082"]
+12-Nov-2025 10:39:52.270 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [476] milliseconds
+12-Nov-2025 10:51:52.405 INFO [Catalina-utility-2] org.apache.catalina.users.MemoryUserDatabase.backgroundProcess Reloading memory user database [UserDatabase] from updated source [file:/tomcat/tomcat_versions/multi-instance/instance-2/conf/tomcat-users.xml]
+12-Nov-2025 10:51:52.406 SEVERE [Catalina-utility-2] org.apache.catalina.users.MemoryUserDatabase.open The specified user database [conf/tomcat-users.xml] could not be found
+12-Nov-2025 10:56:10.788 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/11.0.14
+12-Nov-2025 10:56:10.790 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Nov 5 2025 19:03:02 UTC
+12-Nov-2025 10:56:10.791 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 11.0.14.0
+12-Nov-2025 10:56:10.791 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Linux
+12-Nov-2025 10:56:10.791 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            5.14.0-570.58.1.el9_6.x86_64
+12-Nov-2025 10:56:10.791 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+12-Nov-2025 10:56:10.791 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /tomcat/java_versions/jdk-17
+12-Nov-2025 10:56:10.791 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17+35-2724
+12-Nov-2025 10:56:10.791 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+12-Nov-2025 10:56:10.791 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /tomcat/multi-instance/instance-2
+12-Nov-2025 10:56:10.791 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /tomcat/tomcat_versions/apache-tomcat-11.0.14
+12-Nov-2025 10:56:10.798 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/tomcat/multi-instance/instance-2/conf/logging.properties
+12-Nov-2025 10:56:10.799 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+12-Nov-2025 10:56:10.799 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+12-Nov-2025 10:56:10.799 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+12-Nov-2025 10:56:10.799 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+12-Nov-2025 10:56:10.799 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+12-Nov-2025 10:56:10.799 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+12-Nov-2025 10:56:10.799 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+12-Nov-2025 10:56:10.799 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+12-Nov-2025 10:56:10.799 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+12-Nov-2025 10:56:10.799 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --enable-native-access=ALL-UNNAMED
+12-Nov-2025 10:56:10.799 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/tomcat/multi-instance/instance-2
+12-Nov-2025 10:56:10.799 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/tomcat/tomcat_versions/apache-tomcat-11.0.14
+12-Nov-2025 10:56:10.799 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/tomcat/multi-instance/instance-2/temp
+12-Nov-2025 10:56:10.800 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib]
+12-Nov-2025 10:56:10.949 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8082"]
+12-Nov-2025 10:56:10.958 SEVERE [main] org.apache.catalina.util.LifecycleBase.handleSubClassException Failed to initialize component [Connector["http-nio-8082"]]
+	org.apache.catalina.LifecycleException: Protocol handler initialization failed
+		at org.apache.catalina.connector.Connector.initInternal(Connector.java:1076)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:122)
+		at org.apache.catalina.core.StandardService.initInternal(StandardService.java:520)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:122)
+		at org.apache.catalina.core.StandardServer.initInternal(StandardServer.java:951)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:122)
+		at org.apache.catalina.startup.Catalina.load(Catalina.java:707)
+		at org.apache.catalina.startup.Catalina.load(Catalina.java:730)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+		at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+		at org.apache.catalina.startup.Bootstrap.load(Bootstrap.java:296)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:469)
+	Caused by: java.net.BindException: Address already in use
+		at java.base/sun.nio.ch.Net.bind0(Native Method)
+		at java.base/sun.nio.ch.Net.bind(Net.java:555)
+		at java.base/sun.nio.ch.ServerSocketChannelImpl.netBind(ServerSocketChannelImpl.java:337)
+		at java.base/sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:294)
+		at org.apache.tomcat.util.net.NioEndpoint.initServerSocket(NioEndpoint.java:265)
+		at org.apache.tomcat.util.net.NioEndpoint.bind(NioEndpoint.java:220)
+		at org.apache.tomcat.util.net.AbstractEndpoint.bindWithCleanup(AbstractEndpoint.java:1600)
+		at org.apache.tomcat.util.net.AbstractEndpoint.init(AbstractEndpoint.java:1613)
+		at org.apache.coyote.AbstractProtocol.init(AbstractProtocol.java:633)
+		at org.apache.coyote.http11.AbstractHttp11Protocol.init(AbstractHttp11Protocol.java:83)
+		at org.apache.catalina.connector.Connector.initInternal(Connector.java:1074)
+		... 13 more
+12-Nov-2025 10:56:10.959 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [309] milliseconds
+12-Nov-2025 10:56:10.983 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+12-Nov-2025 10:56:10.983 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/11.0.14]
+12-Nov-2025 10:56:10.994 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/tomcat/multi-instance/instance-2/webapps/sample.war]
+12-Nov-2025 10:56:11.183 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/tomcat/multi-instance/instance-2/webapps/sample.war] has finished in [188] ms
+12-Nov-2025 10:56:11.183 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/tomcat/multi-instance/instance-2/webapps/docs]
+12-Nov-2025 10:56:11.207 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/tomcat/multi-instance/instance-2/webapps/docs] has finished in [24] ms
+12-Nov-2025 10:56:11.208 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/tomcat/multi-instance/instance-2/webapps/examples]
+12-Nov-2025 10:56:11.345 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/tomcat/multi-instance/instance-2/webapps/examples] has finished in [137] ms
+12-Nov-2025 10:56:11.346 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/tomcat/multi-instance/instance-2/webapps/host-manager]
+12-Nov-2025 10:56:11.360 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/tomcat/multi-instance/instance-2/webapps/host-manager] has finished in [14] ms
+12-Nov-2025 10:56:11.360 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/tomcat/multi-instance/instance-2/webapps/manager]
+12-Nov-2025 10:56:11.372 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/tomcat/multi-instance/instance-2/webapps/manager] has finished in [12] ms
+12-Nov-2025 10:56:11.372 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/tomcat/multi-instance/instance-2/webapps/ROOT]
+12-Nov-2025 10:56:11.381 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/tomcat/multi-instance/instance-2/webapps/ROOT] has finished in [8] ms
+12-Nov-2025 10:56:11.383 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [424] milliseconds
+12-Nov-2025 10:56:11.386 SEVERE [main] org.apache.catalina.core.StandardServer.await Failed to create server shutdown socket on address [localhost] and port [8007] (base port [8007] and offset [0])
+	java.net.BindException: Address already in use
+		at java.base/sun.nio.ch.Net.bind0(Native Method)
+		at java.base/sun.nio.ch.Net.bind(Net.java:555)
+		at java.base/sun.nio.ch.Net.bind(Net.java:544)
+		at java.base/sun.nio.ch.NioSocketImpl.bind(NioSocketImpl.java:643)
+		at java.base/java.net.ServerSocket.bind(ServerSocket.java:388)
+		at java.base/java.net.ServerSocket.<init>(ServerSocket.java:274)
+		at org.apache.catalina.core.StandardServer.await(StandardServer.java:530)
+		at org.apache.catalina.startup.Catalina.await(Catalina.java:846)
+		at org.apache.catalina.startup.Catalina.start(Catalina.java:794)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+		at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+		at org.apache.catalina.startup.Bootstrap.start(Bootstrap.java:339)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:470)
+12-Nov-2025 10:56:11.386 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8082"]
+12-Nov-2025 10:56:11.386 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+12-Nov-2025 10:56:11.398 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8082"]
+12-Nov-2025 10:56:11.400 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8082"]
+12-Nov-2025 11:01:51.038 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+12-Nov-2025 11:01:51.039 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8082"]
+12-Nov-2025 11:01:51.041 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+12-Nov-2025 11:01:51.045 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc JDBC driver de-registration failed for web application [ROOT]
+	java.io.FileNotFoundException: org/apache/catalina/loader/JdbcLeakPrevention.class
+		at org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc(WebappClassLoaderBase.java:1465)
+		at org.apache.catalina.loader.WebappClassLoaderBase.clearReferences(WebappClassLoaderBase.java:1413)
+		at org.apache.catalina.loader.WebappClassLoaderBase.stop(WebappClassLoaderBase.java:1350)
+		at org.apache.catalina.loader.WebappLoader.stopInternal(WebappLoader.java:366)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.core.StandardContext.stopInternal(StandardContext.java:4689)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.core.ContainerBase$StopChild.call(ContainerBase.java:1172)
+		at org.apache.catalina.core.ContainerBase$StopChild.call(ContainerBase.java:1167)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:81)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+		at org.apache.catalina.core.ContainerBase.stopInternal(ContainerBase.java:779)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.core.ContainerBase$StopChild.call(ContainerBase.java:1172)
+		at org.apache.catalina.core.ContainerBase$StopChild.call(ContainerBase.java:1167)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:81)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+		at org.apache.catalina.core.ContainerBase.stopInternal(ContainerBase.java:779)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.core.StandardService.stopInternal(StandardService.java:466)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.core.StandardServer.stopInternal(StandardServer.java:909)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.startup.Catalina.stop(Catalina.java:831)
+		at org.apache.catalina.startup.Catalina.start(Catalina.java:795)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+		at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+		at org.apache.catalina.startup.Bootstrap.start(Bootstrap.java:339)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:470)
+12-Nov-2025 11:01:51.050 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc JDBC driver de-registration failed for web application [sample]
+	java.lang.IllegalStateException: java.nio.file.NoSuchFileException: /tomcat/tomcat_versions/multi-instance/instance-2/webapps/sample.war
+		at org.apache.catalina.webresources.AbstractSingleArchiveResourceSet.getArchiveEntry(AbstractSingleArchiveResourceSet.java:99)
+		at org.apache.catalina.webresources.AbstractArchiveResourceSet.getResource(AbstractArchiveResourceSet.java:255)
+		at org.apache.catalina.webresources.StandardRoot.getResourceInternal(StandardRoot.java:273)
+		at org.apache.catalina.webresources.Cache.getResource(Cache.java:64)
+		at org.apache.catalina.webresources.StandardRoot.getResource(StandardRoot.java:212)
+		at org.apache.catalina.webresources.StandardRoot.getClassLoaderResource(StandardRoot.java:221)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResourceAsStream(WebappClassLoaderBase.java:961)
+		at org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc(WebappClassLoaderBase.java:1463)
+		at org.apache.catalina.loader.WebappClassLoaderBase.clearReferences(WebappClassLoaderBase.java:1413)
+		at org.apache.catalina.loader.WebappClassLoaderBase.stop(WebappClassLoaderBase.java:1350)
+		at org.apache.catalina.loader.WebappLoader.stopInternal(WebappLoader.java:366)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.core.StandardContext.stopInternal(StandardContext.java:4689)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.core.ContainerBase$StopChild.call(ContainerBase.java:1172)
+		at org.apache.catalina.core.ContainerBase$StopChild.call(ContainerBase.java:1167)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:81)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+		at org.apache.catalina.core.ContainerBase.stopInternal(ContainerBase.java:779)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.core.ContainerBase$StopChild.call(ContainerBase.java:1172)
+		at org.apache.catalina.core.ContainerBase$StopChild.call(ContainerBase.java:1167)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:81)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+		at org.apache.catalina.core.ContainerBase.stopInternal(ContainerBase.java:779)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.core.StandardService.stopInternal(StandardService.java:466)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.core.StandardServer.stopInternal(StandardServer.java:909)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.startup.Catalina.stop(Catalina.java:831)
+		at org.apache.catalina.startup.Catalina.start(Catalina.java:795)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+		at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+		at org.apache.catalina.startup.Bootstrap.start(Bootstrap.java:339)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:470)
+	Caused by: java.nio.file.NoSuchFileException: /tomcat/tomcat_versions/multi-instance/instance-2/webapps/sample.war
+		at java.base/sun.nio.fs.UnixException.translateToIOException(UnixException.java:92)
+		at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:106)
+		at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:111)
+		at java.base/sun.nio.fs.UnixFileAttributeViews$Basic.readAttributes(UnixFileAttributeViews.java:55)
+		at java.base/sun.nio.fs.UnixFileSystemProvider.readAttributes(UnixFileSystemProvider.java:149)
+		at java.base/sun.nio.fs.LinuxFileSystemProvider.readAttributes(LinuxFileSystemProvider.java:99)
+		at java.base/java.nio.file.Files.readAttributes(Files.java:1851)
+		at java.base/java.util.zip.ZipFile$Source.get(ZipFile.java:1264)
+		at java.base/java.util.zip.ZipFile$CleanableResource.<init>(ZipFile.java:709)
+		at java.base/java.util.zip.ZipFile.<init>(ZipFile.java:243)
+		at java.base/java.util.zip.ZipFile.<init>(ZipFile.java:172)
+		at java.base/java.util.jar.JarFile.<init>(JarFile.java:347)
+		at org.apache.catalina.webresources.AbstractArchiveResourceSet.openJarFile(AbstractArchiveResourceSet.java:323)
+		at org.apache.catalina.webresources.AbstractSingleArchiveResourceSet.getArchiveEntry(AbstractSingleArchiveResourceSet.java:95)
+		... 39 more
+12-Nov-2025 11:01:51.053 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc JDBC driver de-registration failed for web application [examples]
+	java.lang.IllegalStateException: java.nio.file.NoSuchFileException: /tomcat/tomcat_versions/multi-instance/instance-2/webapps/examples/WEB-INF/lib/taglibs-standard-impl-1.2.5-migrated-0.0.1.jar
+		at org.apache.catalina.webresources.AbstractSingleArchiveResourceSet.getArchiveEntry(AbstractSingleArchiveResourceSet.java:99)
+		at org.apache.catalina.webresources.AbstractArchiveResourceSet.getResource(AbstractArchiveResourceSet.java:255)
+		at org.apache.catalina.webresources.StandardRoot.getResourceInternal(StandardRoot.java:273)
+		at org.apache.catalina.webresources.Cache.getResource(Cache.java:64)
+		at org.apache.catalina.webresources.StandardRoot.getResource(StandardRoot.java:212)
+		at org.apache.catalina.webresources.StandardRoot.getClassLoaderResource(StandardRoot.java:221)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResourceAsStream(WebappClassLoaderBase.java:961)
+		at org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc(WebappClassLoaderBase.java:1463)
+		at org.apache.catalina.loader.WebappClassLoaderBase.clearReferences(WebappClassLoaderBase.java:1413)
+		at org.apache.catalina.loader.WebappClassLoaderBase.stop(WebappClassLoaderBase.java:1350)
+		at org.apache.catalina.loader.WebappLoader.stopInternal(WebappLoader.java:366)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.core.StandardContext.stopInternal(StandardContext.java:4689)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.core.ContainerBase$StopChild.call(ContainerBase.java:1172)
+		at org.apache.catalina.core.ContainerBase$StopChild.call(ContainerBase.java:1167)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:81)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+		at org.apache.catalina.core.ContainerBase.stopInternal(ContainerBase.java:779)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.core.ContainerBase$StopChild.call(ContainerBase.java:1172)
+		at org.apache.catalina.core.ContainerBase$StopChild.call(ContainerBase.java:1167)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:81)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+		at org.apache.catalina.core.ContainerBase.stopInternal(ContainerBase.java:779)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.core.StandardService.stopInternal(StandardService.java:466)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.core.StandardServer.stopInternal(StandardServer.java:909)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.startup.Catalina.stop(Catalina.java:831)
+		at org.apache.catalina.startup.Catalina.start(Catalina.java:795)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+		at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+		at org.apache.catalina.startup.Bootstrap.start(Bootstrap.java:339)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:470)
+	Caused by: java.nio.file.NoSuchFileException: /tomcat/tomcat_versions/multi-instance/instance-2/webapps/examples/WEB-INF/lib/taglibs-standard-impl-1.2.5-migrated-0.0.1.jar
+		at java.base/sun.nio.fs.UnixException.translateToIOException(UnixException.java:92)
+		at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:106)
+		at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:111)
+		at java.base/sun.nio.fs.UnixFileAttributeViews$Basic.readAttributes(UnixFileAttributeViews.java:55)
+		at java.base/sun.nio.fs.UnixFileSystemProvider.readAttributes(UnixFileSystemProvider.java:149)
+		at java.base/sun.nio.fs.LinuxFileSystemProvider.readAttributes(LinuxFileSystemProvider.java:99)
+		at java.base/java.nio.file.Files.readAttributes(Files.java:1851)
+		at java.base/java.util.zip.ZipFile$Source.get(ZipFile.java:1264)
+		at java.base/java.util.zip.ZipFile$CleanableResource.<init>(ZipFile.java:709)
+		at java.base/java.util.zip.ZipFile.<init>(ZipFile.java:243)
+		at java.base/java.util.zip.ZipFile.<init>(ZipFile.java:172)
+		at java.base/java.util.jar.JarFile.<init>(JarFile.java:347)
+		at org.apache.catalina.webresources.AbstractArchiveResourceSet.openJarFile(AbstractArchiveResourceSet.java:323)
+		at org.apache.catalina.webresources.AbstractSingleArchiveResourceSet.getArchiveEntry(AbstractSingleArchiveResourceSet.java:95)
+		... 39 more
+12-Nov-2025 11:01:51.054 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc JDBC driver de-registration failed for web application [host-manager]
+	java.io.FileNotFoundException: org/apache/catalina/loader/JdbcLeakPrevention.class
+		at org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc(WebappClassLoaderBase.java:1465)
+		at org.apache.catalina.loader.WebappClassLoaderBase.clearReferences(WebappClassLoaderBase.java:1413)
+		at org.apache.catalina.loader.WebappClassLoaderBase.stop(WebappClassLoaderBase.java:1350)
+		at org.apache.catalina.loader.WebappLoader.stopInternal(WebappLoader.java:366)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.core.StandardContext.stopInternal(StandardContext.java:4689)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.core.ContainerBase$StopChild.call(ContainerBase.java:1172)
+		at org.apache.catalina.core.ContainerBase$StopChild.call(ContainerBase.java:1167)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:81)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+		at org.apache.catalina.core.ContainerBase.stopInternal(ContainerBase.java:779)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.core.ContainerBase$StopChild.call(ContainerBase.java:1172)
+		at org.apache.catalina.core.ContainerBase$StopChild.call(ContainerBase.java:1167)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:81)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+		at org.apache.catalina.core.ContainerBase.stopInternal(ContainerBase.java:779)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.core.StandardService.stopInternal(StandardService.java:466)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.core.StandardServer.stopInternal(StandardServer.java:909)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.startup.Catalina.stop(Catalina.java:831)
+		at org.apache.catalina.startup.Catalina.start(Catalina.java:795)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+		at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+		at org.apache.catalina.startup.Bootstrap.start(Bootstrap.java:339)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:470)
+12-Nov-2025 11:01:51.055 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc JDBC driver de-registration failed for web application [manager]
+	java.io.FileNotFoundException: org/apache/catalina/loader/JdbcLeakPrevention.class
+		at org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc(WebappClassLoaderBase.java:1465)
+		at org.apache.catalina.loader.WebappClassLoaderBase.clearReferences(WebappClassLoaderBase.java:1413)
+		at org.apache.catalina.loader.WebappClassLoaderBase.stop(WebappClassLoaderBase.java:1350)
+		at org.apache.catalina.loader.WebappLoader.stopInternal(WebappLoader.java:366)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.core.StandardContext.stopInternal(StandardContext.java:4689)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.core.ContainerBase$StopChild.call(ContainerBase.java:1172)
+		at org.apache.catalina.core.ContainerBase$StopChild.call(ContainerBase.java:1167)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:81)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+		at org.apache.catalina.core.ContainerBase.stopInternal(ContainerBase.java:779)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.core.ContainerBase$StopChild.call(ContainerBase.java:1172)
+		at org.apache.catalina.core.ContainerBase$StopChild.call(ContainerBase.java:1167)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:81)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+		at org.apache.catalina.core.ContainerBase.stopInternal(ContainerBase.java:779)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.core.StandardService.stopInternal(StandardService.java:466)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.core.StandardServer.stopInternal(StandardServer.java:909)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.startup.Catalina.stop(Catalina.java:831)
+		at org.apache.catalina.startup.Catalina.start(Catalina.java:795)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+		at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+		at org.apache.catalina.startup.Bootstrap.start(Bootstrap.java:339)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:470)
+12-Nov-2025 11:01:51.057 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc JDBC driver de-registration failed for web application [docs]
+	java.io.FileNotFoundException: org/apache/catalina/loader/JdbcLeakPrevention.class
+		at org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc(WebappClassLoaderBase.java:1465)
+		at org.apache.catalina.loader.WebappClassLoaderBase.clearReferences(WebappClassLoaderBase.java:1413)
+		at org.apache.catalina.loader.WebappClassLoaderBase.stop(WebappClassLoaderBase.java:1350)
+		at org.apache.catalina.loader.WebappLoader.stopInternal(WebappLoader.java:366)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.core.StandardContext.stopInternal(StandardContext.java:4689)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.core.ContainerBase$StopChild.call(ContainerBase.java:1172)
+		at org.apache.catalina.core.ContainerBase$StopChild.call(ContainerBase.java:1167)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:81)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+		at org.apache.catalina.core.ContainerBase.stopInternal(ContainerBase.java:779)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.core.ContainerBase$StopChild.call(ContainerBase.java:1172)
+		at org.apache.catalina.core.ContainerBase$StopChild.call(ContainerBase.java:1167)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:81)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+		at org.apache.catalina.core.ContainerBase.stopInternal(ContainerBase.java:779)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.core.StandardService.stopInternal(StandardService.java:466)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.core.StandardServer.stopInternal(StandardServer.java:909)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.startup.Catalina.stop(Catalina.java:831)
+		at org.apache.catalina.startup.Catalina.start(Catalina.java:795)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+		at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+		at org.apache.catalina.startup.Bootstrap.start(Bootstrap.java:339)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:470)
+12-Nov-2025 11:01:51.058 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8082"]
+12-Nov-2025 11:01:51.067 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8082"]
+12-Nov-2025 11:02:36.360 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/11.0.14
+12-Nov-2025 11:02:36.363 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Nov 5 2025 19:03:02 UTC
+12-Nov-2025 11:02:36.363 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 11.0.14.0
+12-Nov-2025 11:02:36.363 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Linux
+12-Nov-2025 11:02:36.363 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            5.14.0-570.58.1.el9_6.x86_64
+12-Nov-2025 11:02:36.363 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+12-Nov-2025 11:02:36.363 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /tomcat/java_versions/jdk-17
+12-Nov-2025 11:02:36.363 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17+35-2724
+12-Nov-2025 11:02:36.363 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+12-Nov-2025 11:02:36.363 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /tomcat/multi-instances/instance-2
+12-Nov-2025 11:02:36.363 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /tomcat/tomcat_versions/apache-tomcat-11.0.14
+12-Nov-2025 11:02:36.369 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/tomcat/multi-instances/instance-2/conf/logging.properties
+12-Nov-2025 11:02:36.369 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+12-Nov-2025 11:02:36.369 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+12-Nov-2025 11:02:36.369 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+12-Nov-2025 11:02:36.370 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+12-Nov-2025 11:02:36.370 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+12-Nov-2025 11:02:36.370 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+12-Nov-2025 11:02:36.370 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+12-Nov-2025 11:02:36.370 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+12-Nov-2025 11:02:36.370 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+12-Nov-2025 11:02:36.370 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --enable-native-access=ALL-UNNAMED
+12-Nov-2025 11:02:36.370 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/tomcat/multi-instances/instance-2
+12-Nov-2025 11:02:36.370 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/tomcat/tomcat_versions/apache-tomcat-11.0.14
+12-Nov-2025 11:02:36.370 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/tomcat/multi-instances/instance-2/temp
+12-Nov-2025 11:02:36.371 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib]
+12-Nov-2025 11:02:36.508 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8082"]
+12-Nov-2025 11:02:36.519 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [262] milliseconds
+12-Nov-2025 11:02:36.540 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+12-Nov-2025 11:02:36.540 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/11.0.14]
+12-Nov-2025 11:02:36.555 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/tomcat/multi-instances/instance-2/webapps/sample.war]
+12-Nov-2025 11:02:36.718 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/tomcat/multi-instances/instance-2/webapps/sample.war] has finished in [162] ms
+12-Nov-2025 11:02:36.718 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/tomcat/multi-instances/instance-2/webapps/docs]
+12-Nov-2025 11:02:36.736 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/tomcat/multi-instances/instance-2/webapps/docs] has finished in [18] ms
+12-Nov-2025 11:02:36.736 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/tomcat/multi-instances/instance-2/webapps/examples]
+12-Nov-2025 11:02:36.849 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/tomcat/multi-instances/instance-2/webapps/examples] has finished in [113] ms
+12-Nov-2025 11:02:36.849 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/tomcat/multi-instances/instance-2/webapps/host-manager]
+12-Nov-2025 11:02:36.862 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/tomcat/multi-instances/instance-2/webapps/host-manager] has finished in [13] ms
+12-Nov-2025 11:02:36.863 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/tomcat/multi-instances/instance-2/webapps/manager]
+12-Nov-2025 11:02:36.874 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/tomcat/multi-instances/instance-2/webapps/manager] has finished in [12] ms
+12-Nov-2025 11:02:36.874 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/tomcat/multi-instances/instance-2/webapps/ROOT]
+12-Nov-2025 11:02:36.884 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/tomcat/multi-instances/instance-2/webapps/ROOT] has finished in [9] ms
+12-Nov-2025 11:02:36.886 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8082"]
+12-Nov-2025 11:02:36.894 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [374] milliseconds
+12-Nov-2025 11:03:58.620 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+12-Nov-2025 11:03:58.620 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8082"]
+12-Nov-2025 11:03:58.622 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+12-Nov-2025 11:03:58.635 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8082"]
+12-Nov-2025 11:03:58.644 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8082"]
+12-Nov-2025 11:04:12.891 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/11.0.14
+12-Nov-2025 11:04:12.894 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Nov 5 2025 19:03:02 UTC
+12-Nov-2025 11:04:12.894 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 11.0.14.0
+12-Nov-2025 11:04:12.894 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Linux
+12-Nov-2025 11:04:12.894 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            5.14.0-570.58.1.el9_6.x86_64
+12-Nov-2025 11:04:12.894 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+12-Nov-2025 11:04:12.894 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /tomcat/java_versions/jdk-17
+12-Nov-2025 11:04:12.894 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17+35-2724
+12-Nov-2025 11:04:12.894 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+12-Nov-2025 11:04:12.895 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /tomcat/multi-instances/instance-2
+12-Nov-2025 11:04:12.895 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /tomcat/tomcat_versions/apache-tomcat-11.0.14
+12-Nov-2025 11:04:12.899 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/tomcat/multi-instances/instance-2/conf/logging.properties
+12-Nov-2025 11:04:12.899 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+12-Nov-2025 11:04:12.899 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+12-Nov-2025 11:04:12.899 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+12-Nov-2025 11:04:12.899 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+12-Nov-2025 11:04:12.899 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+12-Nov-2025 11:04:12.899 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+12-Nov-2025 11:04:12.899 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+12-Nov-2025 11:04:12.899 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+12-Nov-2025 11:04:12.899 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+12-Nov-2025 11:04:12.900 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --enable-native-access=ALL-UNNAMED
+12-Nov-2025 11:04:12.900 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/tomcat/multi-instances/instance-2
+12-Nov-2025 11:04:12.900 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/tomcat/tomcat_versions/apache-tomcat-11.0.14
+12-Nov-2025 11:04:12.900 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/tomcat/multi-instances/instance-2/temp
+12-Nov-2025 11:04:12.900 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib]
+12-Nov-2025 11:04:13.036 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8082"]
+12-Nov-2025 11:04:13.047 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [256] milliseconds
+12-Nov-2025 11:04:13.067 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+12-Nov-2025 11:04:13.067 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/11.0.14]
+12-Nov-2025 11:04:13.080 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/tomcat/multi-instances/instance-2/webapps/sample.war]
+12-Nov-2025 11:04:13.230 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/tomcat/multi-instances/instance-2/webapps/sample.war] has finished in [149] ms
+12-Nov-2025 11:04:13.230 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/tomcat/multi-instances/instance-2/webapps/docs]
+12-Nov-2025 11:04:13.245 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/tomcat/multi-instances/instance-2/webapps/docs] has finished in [15] ms
+12-Nov-2025 11:04:13.245 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/tomcat/multi-instances/instance-2/webapps/examples]
+12-Nov-2025 11:04:13.354 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/tomcat/multi-instances/instance-2/webapps/examples] has finished in [109] ms
+12-Nov-2025 11:04:13.354 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/tomcat/multi-instances/instance-2/webapps/host-manager]
+12-Nov-2025 11:04:13.367 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/tomcat/multi-instances/instance-2/webapps/host-manager] has finished in [13] ms
+12-Nov-2025 11:04:13.367 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/tomcat/multi-instances/instance-2/webapps/manager]
+12-Nov-2025 11:04:13.378 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/tomcat/multi-instances/instance-2/webapps/manager] has finished in [10] ms
+12-Nov-2025 11:04:13.378 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/tomcat/multi-instances/instance-2/webapps/ROOT]
+12-Nov-2025 11:04:13.386 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/tomcat/multi-instances/instance-2/webapps/ROOT] has finished in [8] ms
+12-Nov-2025 11:04:13.390 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8082"]
+12-Nov-2025 11:04:13.396 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [348] milliseconds
+12-Nov-2025 11:14:55.431 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+12-Nov-2025 11:14:55.432 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8082"]
+12-Nov-2025 11:14:55.434 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+12-Nov-2025 11:14:55.449 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8082"]
+12-Nov-2025 11:14:55.457 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8082"]
+12-Nov-2025 11:20:35.433 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/11.0.14
+12-Nov-2025 11:20:35.436 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Nov 5 2025 19:03:02 UTC
+12-Nov-2025 11:20:35.436 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 11.0.14.0
+12-Nov-2025 11:20:35.436 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Linux
+12-Nov-2025 11:20:35.436 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            5.14.0-570.58.1.el9_6.x86_64
+12-Nov-2025 11:20:35.436 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+12-Nov-2025 11:20:35.436 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /tomcat/java_versions/jdk-17
+12-Nov-2025 11:20:35.436 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17+35-2724
+12-Nov-2025 11:20:35.436 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+12-Nov-2025 11:20:35.436 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /tomcat/multi-instances/edu
+12-Nov-2025 11:20:35.437 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /tomcat/tomcat_versions/apache-tomcat-11.0.14
+12-Nov-2025 11:20:35.441 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/tomcat/multi-instances/edu/conf/logging.properties
+12-Nov-2025 11:20:35.442 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+12-Nov-2025 11:20:35.442 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+12-Nov-2025 11:20:35.442 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+12-Nov-2025 11:20:35.442 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+12-Nov-2025 11:20:35.442 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+12-Nov-2025 11:20:35.442 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+12-Nov-2025 11:20:35.442 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+12-Nov-2025 11:20:35.442 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+12-Nov-2025 11:20:35.442 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+12-Nov-2025 11:20:35.442 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --enable-native-access=ALL-UNNAMED
+12-Nov-2025 11:20:35.442 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/tomcat/multi-instances/edu
+12-Nov-2025 11:20:35.442 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/tomcat/tomcat_versions/apache-tomcat-11.0.14
+12-Nov-2025 11:20:35.442 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/tomcat/multi-instances/edu/temp
+12-Nov-2025 11:20:35.443 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib]
+12-Nov-2025 11:20:35.578 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8083"]
+12-Nov-2025 11:20:35.590 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [272] milliseconds
+12-Nov-2025 11:20:35.612 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+12-Nov-2025 11:20:35.612 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/11.0.14]
+12-Nov-2025 11:20:35.627 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/tomcat/multi-instances/edu/webapps/sample.war]
+12-Nov-2025 11:20:35.796 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/tomcat/multi-instances/edu/webapps/sample.war] has finished in [169] ms
+12-Nov-2025 11:20:35.797 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/tomcat/multi-instances/edu/webapps/manager]
+12-Nov-2025 11:20:35.819 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/tomcat/multi-instances/edu/webapps/manager] has finished in [22] ms
+12-Nov-2025 11:20:35.819 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/tomcat/multi-instances/edu/webapps/examples]
+12-Nov-2025 11:20:35.953 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/tomcat/multi-instances/edu/webapps/examples] has finished in [134] ms
+12-Nov-2025 11:20:35.953 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/tomcat/multi-instances/edu/webapps/host-manager]
+12-Nov-2025 11:20:35.965 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/tomcat/multi-instances/edu/webapps/host-manager] has finished in [12] ms
+12-Nov-2025 11:20:35.965 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/tomcat/multi-instances/edu/webapps/ROOT]
+12-Nov-2025 11:20:35.975 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/tomcat/multi-instances/edu/webapps/ROOT] has finished in [10] ms
+12-Nov-2025 11:20:35.975 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/tomcat/multi-instances/edu/webapps/docs]
+12-Nov-2025 11:20:35.985 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/tomcat/multi-instances/edu/webapps/docs] has finished in [10] ms
+12-Nov-2025 11:20:35.987 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8083"]
+12-Nov-2025 11:20:35.995 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [405] milliseconds

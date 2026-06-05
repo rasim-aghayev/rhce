@@ -1,0 +1,18 @@
+$ORIGIN .
+$TTL 10800	; 3 hours
+edu.local		IN SOA	edu.local. edu.local. (
+				0          ; serial
+				86400      ; refresh (1 day)
+				3600       ; retry (1 hour)
+				604800     ; expire (1 week)
+				10800      ; minimum (3 hours)
+				)
+			NS	edu.local.
+			A	127.0.0.1
+			MX	10 mail.edu.local.
+			AAAA	::1
+$ORIGIN edu.local.
+mail			A	192.168.153.15
+node01			A	192.168.153.10
+node02			A	192.168.153.11
+node07			CNAME	node02

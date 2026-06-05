@@ -1,0 +1,11 @@
+---
+- hosts: all
+  tasks:
+
+
+    - template:
+        src: /home/sandy/ansible/index.html.j2
+        dest: /etc/motd
+
+          
+

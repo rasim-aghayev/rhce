@@ -1,0 +1,64 @@
+---
+  - hosts: dev
+    tasks:
+
+      - name: Add the user 'webdev'
+        ansible.builtin.user:
+          name: webdev
+          state: present
+
+
+      - name: Change file ownership, group and permissions
+        ansible.builtin.file:
+          path: /webdev
+          state: directory
+          owner: webdev
+          mode: '2755'
+ 
+
+      - name: Allow apache to modify files in /srv/git_repos
+        community.general.sefcontext:
+          target: '/webdev(/.*)?'
+          setype: httpd_sys_content_t
+          state: present
+
+
+      - name: Run command if /path/to/database does not exist (with 'cmd' parameter)
+        ansible.builtin.command: restorecon -irv /webdev
+
+      - name: Copy using inline content
+        ansible.builtin.copy:
+          content: 'Development'
+          dest: /webdev/index.html
+
+
+      - name: Remove the Apache package
+        ansible.builtin.yum:
+          name: httpd
+          state: present
+
+
+      - name: Create a symbolic link
+        ansible.builtin.file:
+          src: /webdev
+          dest:  /var/www/html/webdev
+          state: link
+
+      - name: Enable service httpd, and not touch the state
+        ansible.builtin.service:
+           name: httpd
+           state: reloaded
+           enabled: yes
+
+
+      - name: Permanently enable https service, also enable it immediately if possible
+        ansible.posix.firewalld:
+          service: http
+          state: enabled
+          permanent: true
+          immediate: true
+
+
+
+
+

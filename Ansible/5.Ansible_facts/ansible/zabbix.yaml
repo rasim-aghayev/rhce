@@ -1,0 +1,27 @@
+---
+- hosts: all
+  gather_facts: yes
+  tasks:
+
+    - name: Collect package facts
+      ansible.builtin.package_facts:
+        manager: auto
+
+    - name: Install zabbix-agent if not installed
+      ansible.builtin.dnf:
+        name: zabbix-agent
+        state: present
+      become: yes
+      when: "'zabbix-agent' not in ansible_facts.packages"
+
+    - name: Write installed hosts to file
+      ansible.builtin.lineinfile:
+        path: /home/sandy/ansible/zabbix_agent_installed
+        line: "{{ inventory_hostname }} installed"
+        create: yes
+          #owner: sandy
+          #group: sandy
+          #mode: '0644'
+      delegate_to: localhost
+      run_once: false
+      when: "'zabbix-agent' in ansible_facts.packages"

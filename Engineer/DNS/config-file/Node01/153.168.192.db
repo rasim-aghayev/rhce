@@ -1,0 +1,15 @@
+$TTL 1D
+@	IN SOA	@ edu.local. (
+					0	; serial
+					1D	; refresh
+					1H	; retry
+					1W	; expire
+					3H )	; minimum
+	NS	@
+	A	127.0.0.1
+	AAAA	::1
+	PTR	localhost.
+
+10	PTR	node01.edu.local
+11	PTR	node02.edu.local
+15	PTR	mail.edu.local

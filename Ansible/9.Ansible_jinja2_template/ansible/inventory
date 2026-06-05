@@ -1,0 +1,13 @@
+[dev]
+node2.example.com
+
+[proxy]
+node3.example.com
+
+[prod]
+node4.example.com
+node5.example.com
+
+
+[webserver:children]
+prod

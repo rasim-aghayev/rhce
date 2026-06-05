@@ -1,0 +1,23 @@
+---
+- hosts: all
+  tasks:
+
+
+    - template:
+        src: /home/sandy/ansible/dev.j2
+        dest: /etc/motd
+      when: "'dev' in group_names"
+
+    - template:
+        src: /home/sandy/ansible/database.j2
+        dest: /etc/motd
+      when: "'proxy' in group_names"
+
+
+    - template:
+        src: /home/sandy/ansible/webserver.j2
+        dest: /etc/motd
+      when: "'webserver' in group_names"
+
+          
+

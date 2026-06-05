@@ -1,0 +1,17 @@
+[test]
+node2.example.com
+
+[proxy]
+node3.example.com mydistro=inventory_host_vars
+
+[prod]
+node4.example.com
+node5.example.com
+
+[devops:children]
+prod
+
+#[proxy:vars]
+#mydistro= inventory_group_vars
+
+

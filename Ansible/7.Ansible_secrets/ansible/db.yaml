@@ -1,0 +1,50 @@
+---
+- name: Vault ilə DB password istifadə
+  hosts: all
+
+  vars:
+    vault_pass_file: /home/sandy/.vault_pass
+    vault_file_path: /home/sandy/ansible/secrets.yml
+
+  tasks:
+
+    - name: Vault file yoxlanır (control node)
+      stat:
+        path: "{{ vault_file_path }}"
+      register: vault_file
+      delegate_to: localhost
+      run_once: true
+
+    - name: Vault ilə işləmə bloku
+      block:
+
+        - name: Əgər vault file yoxdursa fail et
+          fail:
+            msg: "Vault file tapılmadı"
+          when: not vault_file.stat.exists
+
+        - name: Vault decrypt et
+          command: >
+            ansible-vault view {{ vault_file_path }}
+            --vault-password-file {{ vault_pass_file }}
+          register: vault_output
+          delegate_to: localhost
+          run_once: true
+
+        - name: DB password göstər
+          debug:
+            msg: "Database password is {{ vault_output.stdout }}"
+
+      rescue:
+
+        - debug:
+            msg: "Vault error baş verdi"
+
+      always:
+
+        - name: Cleanup et
+          file:
+            path: /tmp/temp_vault_files
+            state: absent
+          delegate_to: localhost
+          run_once: true

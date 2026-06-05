@@ -1,0 +1,5 @@
+userslist:
+  - username: alice
+    job: developer
+  - username: bob
+    job: manager
